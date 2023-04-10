@@ -13,7 +13,7 @@ The motivation is to build a minimalistic buildroot image that has UI capabiliti
 In recent times, the demand for retro games has increased. But most of these consoles are single-player focused. This project will demonstrate how multiplayer capability can be brought to such games and make the experience more engaging.
 
 # Block Diagram
-![Block-Diagram](https://user-images.githubusercontent.com/112123073/230853701-7f2a1bd2-114d-4139-978c-cb1aaf95724c.jpg)
+![Block-Diagram](https://user-images.githubusercontent.com/112123073/230853944-8fcdb839-2d24-461c-917e-a1044cd57fab.jpg)
 
 # Target Build System
 The target build system is Buildroot.
@@ -29,8 +29,8 @@ I will be buying Joystick controllers. I have received one Raspberry from the de
 * https://github.com/m-pilia/pong : Pong-Pong Game implemented with ncurses
 
 # Previously Discussed Content
-* Making custom kernel images with Buildroot
-* Linux Driver Development and Custom commands support
+* Making custom kernel images with Buildroot (From Week 3 Lecture Videos and Assignment 4 onwards)
+* Linux Driver Development (From Week 5 and 6 Lecture Videos and Assignment 7 onwards)
 
 # New Content
 * Creating Buildroot image for Raspberry
