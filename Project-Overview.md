@@ -1,45 +1,51 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+To develop Multiplayer PingPong Game that allows two players to discover, connect and play the game running on two Raspberry Pi's using Joystick. Both the players will have Game installed on their Raspberry Pi, the players discover each other by broadcasting over UDP. Once discovered, a TCP connection will be established for more reliable service. A Joystick will be used for controlling the play. The UI of the game will be rendered using Linux Frame Buffer.
 
+# Goals
+* To create buildroot image with support for ncurses for rendering Game UI using Linux Frame buffer.
+* Developing I2C driver for getting from Joystick.
+* To create a wrapper library that handles communication over TCP.
+* Develop a simple ping-pong game.
+
+# Motivation
+The motivation is to build a minimalistic buildroot image that has UI capabilities, boots within seconds, and launches the application. Using UDP for broadcasting and TCP for more reliable communication. And developing an I2C driver for reading data from the joystick.
+
+In recent times, the demand for retro games has increased. But most of these consoles are single-player focused. This project will demonstrate how multiplayer capability can be brought to such games and make the experience more engaging.
+
+# Block Diagram
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system is Buildroot.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+* Two Raspberry Pi boards 
+* Two Joystick Controller with I2C interface
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I will be buying Joystick controllers. I have received one Raspberry from the department and the other one I will get from the department as I make progress.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+* https://docs.kernel.org/i2c/writing-clients.html
+* https://github.com/m-pilia/pong : Pong-Pong Game implemented with ncurses
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Making custom kernel images with Buildroot
+* Linux Driver Development and Custom commands support
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Creating Buildroot image for Raspberry
+* Using UDP for discovery
+* Using Frame buffer for displaying UI
+* I2C driver implementation
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+NA
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+* Buildroot will be hosted at [TBD]
+* Applications code will be hosted in a repository at [TBD]
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+NA
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+TBD: Include a link to the shared schedule wiki page below.
