@@ -13,6 +13,7 @@ The motivation is to build a minimalistic buildroot image that has UI capabiliti
 In recent times, the demand for retro games has increased. But most of these consoles are single-player focused. This project will demonstrate how multiplayer capability can be brought to such games and make the experience more engaging.
 
 # Block Diagram
+![Block-Diagram](https://user-images.githubusercontent.com/112123073/230853701-7f2a1bd2-114d-4139-978c-cb1aaf95724c.jpg)
 
 # Target Build System
 The target build system is Buildroot.
