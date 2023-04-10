@@ -19,8 +19,8 @@ In recent times, the demand for retro games has increased. But most of these con
 The target build system is Buildroot.
 
 # Hardware Platform
-* Two Raspberry Pi boards 
-* Two Joystick Controller with I2C interface
+* Raspberry Pi boards 
+* Joystick Controller with I2C interface
 
 I will be buying Joystick controllers. I have received one Raspberry from the department and the other one I will get from the department as I make progress.
 
