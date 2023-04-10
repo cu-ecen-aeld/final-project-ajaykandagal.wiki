@@ -8,7 +8,7 @@ To develop Multiplayer PingPong Game that allows two players to discover, connec
 * Develop a simple ping-pong game.
 
 # Motivation
-The motivation is to build a minimalistic buildroot image that has UI capabilities, boots within seconds, and launches the application. Using UDP for broadcasting and TCP for more reliable communication. And developing an I2C driver for reading data from the joystick.
+The motivation is to build a minimalistic buildroot image with UI capabilities, which boots within seconds and launches the application using UDP for broadcasting and TCP for more reliable communication. And developing an I2C driver for reading data from the joystick.
 
 In recent times, the demand for retro games has increased. But most of these consoles are single-player focused. This project will demonstrate how multiplayer capability can be brought to such games and make the experience more engaging.
 
@@ -42,11 +42,11 @@ I will be buying Joystick controllers. I have received one Raspberry from the de
 NA
 
 # Source Code Organization
-* Buildroot will be hosted at [TBD]
-* Applications code will be hosted in a repository at [TBD]
+* Buildroot will be hosted at [link](https://github.com/ajaykandagal/final-project-ajaykandagal-buildroot)
+* Applications code will be hosted in a repository at [link](https://github.com/cu-ecen-aeld/final-project-ajaykandagal)
 
 # Group Overview
 NA
 
 # Schedule Page
-TBD: Include a link to the shared schedule wiki page below.
+The project can be found [here](https://github.com/users/ajaykandagal/projects/1)
