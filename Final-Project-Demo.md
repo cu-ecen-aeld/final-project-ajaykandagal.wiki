@@ -3,7 +3,7 @@
 This page provides an overview of the execution of the AESD Final Project Multiplayer Ping-Pong Game.
 
 # Video Outline
-See <TODO: insert a link to video>
+Watch Demo [Video](https://www.youtube.com/watch?v=bGqjX9NenF0)
 
 The video demonstrates:
 * Hardware Setup
